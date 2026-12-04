@@ -2,7 +2,7 @@
 # Keep model IDs and labels paired; consumers must try entries in this exact order.
 # max_output_tokens is a ceiling only; models may complete with fewer tokens.
 summary:
-  max_output_tokens: 800
+  max_output_tokens: 2048
 
 output_policy:
   format: markdown
