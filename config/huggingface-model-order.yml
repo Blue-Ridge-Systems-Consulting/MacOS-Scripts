@@ -22,6 +22,9 @@ models:
   - id: hf-gpt-oss-120b
     label: Hugging Face GPT-OSS 120B
     model: openai/gpt-oss-120b:cheapest
-  - id: minimax-m2-5
-    label: MiniMax M2.5
-    model: MiniMaxAI/MiniMax-M2.5:cheapest
+  - id: novita-kimi-k2-0905
+    label: Novita Kimi K2 0905
+    model: moonshotai/kimi-k2-0905
+  - id: novita-deepseek-v4-1-flash-1017
+    label: Novita DeepSeek V4.1 Flash 1017
+    model: deepseek/deepseek-v4.1-flash-1017
