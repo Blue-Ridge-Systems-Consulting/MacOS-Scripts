@@ -19,9 +19,9 @@ models:
   - id: groq-gpt-oss-120b
     label: Groq GPT-OSS 120B
     model: openai/gpt-oss-120b:groq
-  - id: hf-gpt-oss-120b
-    label: Hugging Face GPT-OSS 120B
-    model: openai/gpt-oss-120b:cheapest
+  - id: novita-ling-3-1-flash
+    label: Novita Ling 3.1 Flash
+    model: inclusionai/ling-3.1-flash
   - id: novita-kimi-k2-0905
     label: Novita Kimi K2 0905
     model: moonshotai/kimi-k2-0905
