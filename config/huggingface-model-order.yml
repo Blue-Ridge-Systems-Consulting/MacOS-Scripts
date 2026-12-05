@@ -2,7 +2,7 @@
 # Keep model IDs and labels paired; consumers must try entries in this exact order.
 # max_output_tokens is a ceiling only; models may complete with fewer tokens.
 summary:
-  max_output_tokens: 800
+  max_output_tokens: 2048
 
 output_policy:
   format: markdown
@@ -19,9 +19,12 @@ models:
   - id: groq-gpt-oss-120b
     label: Groq GPT-OSS 120B
     model: openai/gpt-oss-120b:groq
-  - id: hf-gpt-oss-120b
-    label: Hugging Face GPT-OSS 120B
-    model: openai/gpt-oss-120b:cheapest
-  - id: minimax-m2-5
-    label: MiniMax M2.5
-    model: MiniMaxAI/MiniMax-M2.5:cheapest
+  - id: novita-ling-3-1-flash
+    label: Novita Ling 3.1 Flash
+    model: inclusionai/ling-3.1-flash
+  - id: novita-kimi-k2-0905
+    label: Novita Kimi K2 0905
+    model: moonshotai/kimi-k2-0905
+  - id: novita-deepseek-v4-1-flash-1017
+    label: Novita DeepSeek V4.1 Flash 1017
+    model: deepseek/deepseek-v4.1-flash-1017
