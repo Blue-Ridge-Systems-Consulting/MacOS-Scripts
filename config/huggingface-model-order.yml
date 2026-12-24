@@ -13,18 +13,19 @@ output_policy:
   prohibit_postscript: true
 
 models:
-  - id: cloudflare-gpt-oss-120b
-    label: Cloudflare GPT-OSS 120B
-    model: "@cf/openai/gpt-oss-120b"
   - id: groq-gpt-oss-120b
     label: Groq GPT-OSS 120B
     model: openai/gpt-oss-120b:groq
-  - id: novita-ling-3-1-flash
-    label: Novita Ling 3.1 Flash
-    model: inclusionai/ling-3.1-flash
-  - id: novita-kimi-k2-0905
-    label: Novita Kimi K2 0905
-    model: moonshotai/kimi-k2-0905
-  - id: novita-deepseek-v4-1-flash-1017
-    label: Novita DeepSeek V4.1 Flash 1017
-    model: deepseek/deepseek-v4.1-flash-1017
+  - id: cloudflare-gpt-oss-120b
+    label: Cloudflare GPT-OSS 120B
+    model: "@cf/openai/gpt-oss-120b"
+  # Copilot-enabled report workflows try GitHub Copilot here, after the first two models.
+  - id: cloudflare-deepseek-v4-1-flash-1214
+    label: Cloudflare DeepSeek V4.1 Flash 1214
+    model: "@cf/deepseek-ai/deepseek-v4.1-flash-1214"
+  - id: novita-deepseek-v4-1-flash-1214
+    label: Novita DeepSeek V4.1 Flash 1214
+    model: deepseek/deepseek-v4.1-flash-1214
+  - id: huggingface-gpt-oss-120b
+    label: Hugging Face GPT-OSS 120B
+    model: openai/gpt-oss-120b:cheapest
