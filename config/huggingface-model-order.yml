@@ -23,9 +23,9 @@ models:
   - id: cloudflare-deepseek-v4-1-flash-1214
     label: Cloudflare DeepSeek V4.1 Flash 1214
     model: "@cf/deepseek-ai/deepseek-v4.1-flash-1214"
-  - id: novita-deepseek-v4-1-flash-1214
-    label: Novita DeepSeek V4.1 Flash 1214
-    model: deepseek/deepseek-v4.1-flash-1214
+  - id: huggingface-deepseek-v4-1-flash-1214
+    label: Hugging Face DeepSeek V4.1 Flash 1214 (DeepInfra)
+    model: deepseek-ai/DeepSeek-V4.1-Flash-1214:deepinfra
   - id: huggingface-gpt-oss-120b
     label: Hugging Face GPT-OSS 120B
     model: openai/gpt-oss-120b:cheapest
